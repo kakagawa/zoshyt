@@ -1,4 +1,4 @@
-package ua.artem.zoshyt
+package ua.khanter.zoshyt
 
 import android.content.Intent
 import android.graphics.Bitmap

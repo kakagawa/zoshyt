@@ -65,7 +65,7 @@ keyPassword=...
 
 | | |
 |---|---|
-| Пакет | `ua.artem.zoshyt` |
+| Пакет | `ua.khanter.zoshyt` |
 | Мін. Android | 10 (API 29) |
 | Мова інтерфейсу | українська |
 

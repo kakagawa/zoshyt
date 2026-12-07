@@ -1,4 +1,4 @@
-package ua.artem.zoshyt
+package ua.khanter.zoshyt
 
 import android.content.ContentValues
 import android.content.Context

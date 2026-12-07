@@ -11,11 +11,11 @@ val keystoreProps = listOf(rootProject.file("keystore.properties"), File(System.
     ?.let { f -> Properties().apply { f.inputStream().use { load(it) } } }
 
 android {
-    namespace = "ua.artem.zoshyt"
+    namespace = "ua.khanter.zoshyt"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "ua.artem.zoshyt"
+        applicationId = "ua.khanter.zoshyt"
         minSdk = 29
         targetSdk = 34
         versionCode = 1
